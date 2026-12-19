@@ -1,0 +1,6 @@
+{
+  "name": "The 12 Trials",
+  "description": "Explore Meridian City across 12 open-world 3D story missions, ride motorcycles and drive vehicles, follow GPS navigation, upgrade your fleet, and conquer The Final Trial.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
